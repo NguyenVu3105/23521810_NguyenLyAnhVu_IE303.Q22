@@ -1,0 +1,1 @@
+setMinimumSize(new Dimension(980, 620));
